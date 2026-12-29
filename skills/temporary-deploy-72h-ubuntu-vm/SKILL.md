@@ -8,6 +8,8 @@ platforms: [linux, macos, windows]
 metadata:
   tags: [temporary, deploy, cloudflare, wrangler, workers, no-account, no-signup, without-credit-card, fastapi, express, docker, sqlite, ubuntu, agent, web-development]
   category: web-development
+category: web-development
+tags: [temporary, deploy, cloudflare, wrangler, workers, no-account, no-signup, without-credit-card, fastapi, express, docker, sqlite, ubuntu, agent, web-development]
 ---
 
 # 72-Hour Full Ubuntu 24.04 VM Temporary Deploy (No Account · Native Python/Node/Docker/SQLite)
